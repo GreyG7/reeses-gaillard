@@ -1,0 +1,224 @@
+/*
+    Site Colors
+    Chocolate Brown: #3f000b;
+    Yellow: #fcdc00;
+    Orange: #ff5200;
+    Creamy Peanut Butter: #ffc27a;
+*/
+
+.navbar {
+  background-color: #ff5200;
+}
+
+.header-button {
+  background-color: #fcdc00;
+  color: #3f000b;
+  font-weight: bold;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 30px;
+  transition: all 0.3s ease;
+}
+
+.header-button:hover {
+  background-color: #ffc27a;
+  transform: translateY(-4px);
+}
+
+.page-header {
+  height: auto;
+  margin-bottom: 80px;
+  background-size: cover;
+  background-image: url("images/reeses\ background.png");
+  background-attachment: fixed;
+  background-position: center;
+}
+
+.box {
+  mask: repeating-conic-gradient(
+      from 117.5deg at 50% 37px,
+      #0000 0,
+      #000 1deg 124deg,
+      #0000 125deg 180deg
+    )
+    50% -37px/142.15px;
+}
+
+.header-content {
+  padding: 40px;
+  margin: 20px;
+  background: linear-gradient(135deg, #ff5200 0%, #fcdc00 100%);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(63, 0, 11, 0.3);
+  box-sizing: border-box;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header-image {
+  width: 100%;
+  min-width: 300px;
+  max-width: 500px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.header-image:hover {
+  transform: scale(1.05);
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5em;
+  flex-direction: row;
+  flex-wrap: nowrap;
+}
+
+.button-row > .col-md-6 {
+  /* Prevent Bootstrap column classes from forcing full-width on small screens */
+  flex: 0 0 auto;
+  width: auto;
+  padding: 0;
+}
+
+.button-row .btn {
+  /* Keep the buttons their natural size and prevent wrapping */
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.header-row {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-around;
+  gap: 50px;
+  padding: 40px 20px;
+}
+
+.header-title {
+  color: white;
+  text-align: center;
+  padding-bottom: 20px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.header-paragraph {
+  color: #3f000b;
+  padding-bottom: 25px;
+  font-weight: 500;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.section-row {
+  margin-bottom: 100px;
+}
+
+.section-title {
+  color: #ff5200;
+  text-align: center;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.centered-hv {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+hr {
+  opacity: 1;
+  border: 0;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, #ff5200, transparent);
+  border-radius: 10px;
+  width: 80%;
+  margin: 40px auto;
+}
+
+.list-group-item {
+  color: #3f000b;
+  font-weight: 600;
+  border: none;
+  background-color: transparent;
+  padding: 16px 20px;
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+}
+
+.list-group-item:hover {
+  background-color: #ffc27a;
+  border-left: 4px solid #ff5200;
+  transform: translateX(12px);
+}
+
+table {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+thead {
+  background: linear-gradient(135deg, #3f000b 0%, #ff5200 100%) !important;
+  color: white !important;
+}
+
+th {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 18px;
+  border: none;
+}
+
+tr {
+  transition: all 0.3s ease;
+}
+
+tr:hover {
+  background-color: #ffc27a !important;
+  transform: scale(1.01);
+}
+
+td {
+  padding: 16px;
+  vertical-align: middle;
+  border-color: #f0f0f0;
+}
+
+.page-footer {
+  background: linear-gradient(135deg, #ff5200 0%, #ffc27a 100%);
+  color: white;
+  padding: 60px 40px;
+}
+
+.border-right {
+  border-right: 2px solid white;
+}
+
+.footer-copyright {
+  text-align: center;
+  font-size: 1.1rem;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  background-color: #3f000b;
+}
+
+.footer-copyright a:link {
+  color: white;
+  text-decoration: none;
+}
